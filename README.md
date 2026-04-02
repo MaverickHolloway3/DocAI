@@ -11,6 +11,22 @@
 - **PIN lock** — Optional per-scan PIN protection (hashed with salt; unlock state in-session).
 - **Export** — PDF, HTML, plain text, RTF, Word-compatible HTML, Markdown, JSON, or the original scan image (via share/print where the platform supports it).
 
+## Screenshots
+
+Store app screenshots in **`docs/screenshots/`** in this repo (not in `assets/images/`, which is for the Expo app bundle). Reference them from `README.md` with relative paths so they render on GitHub.
+
+| Dashboard | Review scan → Analyze with AI |
+| :---: | :---: |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Review scan before AI](docs/screenshots/review-analyze.png) |
+
+| Rich text editor | Review & save |
+| :---: | :---: |
+| ![Rich editor](docs/screenshots/rich-editor.png) | ![Review save](docs/screenshots/review-save.png) |
+
+| Export formats | PIN protection (History) |
+| :---: | :---: |
+| ![Export](docs/screenshots/export.png) | ![Set PIN](docs/screenshots/set-pin.png) |
+
 ## Tech stack
 
 - **Expo SDK ~54** · **expo-router** · **TypeScript**
@@ -28,7 +44,7 @@
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/MaverickHolloway3/DocAI.git
    cd DocAI
    ```
 
@@ -86,6 +102,7 @@
 | `services/` | OpenAI scan, storage, export, PIN hashing |
 | `types/` | Shared TypeScript types for scan results |
 | `constants/` | Theming and AI system prompt text |
+| `docs/screenshots/` | README / marketing screenshots (not bundled in the app) |
 
 ## License
 
